@@ -4,7 +4,7 @@ set -eu
 
 IMG="${IMG:-ems:smoke}"
 
-docker build -t "$IMG" .
+[ "${SKIP_BUILD:-0}" = "1" ] || docker build -t "$IMG" .
 
 # menu 10 = display all employees, empty line = continue, 0 = exit
 out="$(printf '10\n\n0\n' | timeout 30 docker run -i --rm "$IMG")"
