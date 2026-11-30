@@ -1,0 +1,14 @@
+.git
+.github
+docs
+scripts
+*.o
+*.exe
+*.log
+.env
+# earlier drafts and scratch files; only project.c and employee_data.txt are used
+main.c
+sample.c
+test.c
+test2.c
+test*.txt
